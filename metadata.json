@@ -1,0 +1,5 @@
+{
+  "name": "ProPrompter AI",
+  "description": "A professional-grade teleprompter web application with Markdown support, real-time controls, and AI script generation.",
+  "requestFramePermissions": []
+}
